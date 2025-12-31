@@ -34,8 +34,8 @@ const Secondary_FILTER_CATEGORIES: FilterCategory[] = [
     heading: "Category",
     items: [
       { label: "All", icon: "Sparkles" },
-      { label: "Scholarships & Financial Aid", icon: "BadgeDollarSign" },
-      { label: "Education", icon: "BookOpen" },
+      { label: "Scholarships & Financial Assistance", icon: "BadgeDollarSign" },
+      { label: "Skill & Employability Enhancement", icon: "BookOpen" },
       { label: "School Infrastructure Development", icon: "Building" },
     ],
   },

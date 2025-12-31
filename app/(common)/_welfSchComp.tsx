@@ -359,8 +359,8 @@ const Sidebar = ({
         )}
       </div>
 
-      {/* Fixed Footer Section */}
-      <div className={`flex-shrink-0 border-t ${isDark ? "border-gray-700" : "border-blue-400"} p-2 space-y-2`}>
+      {/* Fixed Footer Section - Profile Button Removed */}
+      <div className={`flex-shrink-0 border-t ${isDark ? "border-gray-700" : "border-blue-400"} p-2`}>
         <button
           onClick={toggleTheme}
           className={`w-full flex ${open || isMobile ? "flex-row items-center gap-3 px-3" : "flex-col items-center gap-1 px-2"} py-2.5 rounded-lg transition-colors ${
@@ -375,17 +375,6 @@ const Sidebar = ({
           )}
           {(!open && !isMobile) && <span className="text-xs font-medium text-center leading-tight">{isDark ? "Light" : "Dark"}</span>}
           {(open || isMobile) && <span className="text-sm font-medium tracking-wide">{isDark ? "Light Mode" : "Dark Mode"}</span>}
-        </button>
-        <button
-          onClick={() => handleNavigation("/profile")}
-          className={`w-full flex ${open || isMobile ? "flex-row items-center gap-3 px-3" : "flex-col items-center gap-1 px-2"} py-2.5 rounded-lg transition-colors ${
-            isDark ? "hover:bg-gray-800 text-gray-300" : "hover:bg-gray-100 text-gray-700"
-          }`}
-          title="Profile"
-        >
-          <SafeIcon name="UserCircle" className={`flex-shrink-0 transition-all duration-300 ${open || isMobile ? "w-5 h-5" : "w-6 h-6"}`} />
-          {(!open && !isMobile) && <span className="text-xs font-medium text-center leading-tight">Profile</span>}
-          {(open || isMobile) && <span className="text-sm font-medium tracking-wide">Profile</span>}
         </button>
       </div>
     </>

@@ -130,7 +130,7 @@ const data = [
         answer: "Awareness and campaign activities do not charge a fee; for savings components like Sukanya Samriddhi, only the prescribed deposit and usual bank or post office norms apply.",
       },
     ],
-    imageUrl: "/Images/women_welf/beti_bachao_beti_padhao.jpg",
+    imageUrl: "/Images/women_welf/beti_Bachao.jpg",
     launchedYear: 2015,
     category: "Education & Skill Development",
     detailedPage: "women_welfare",

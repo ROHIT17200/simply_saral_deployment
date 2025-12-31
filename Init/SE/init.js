@@ -18,100 +18,6 @@ import SE from "../../models/SecondaryEducation.js"
 
 const schemes = [
   {
-  title: "Vocational Education Scheme (Under NSQF)",
-  shortName: "NSQF Vocational Education",
-  keyInfo: {
-    duration: "Class 9–12",
-    amount: "Free (Government funded)",
-    applyFrom: "2014",
-    lastDate: "As per State Education Board / School",
-  },
-  shortDescription:
-    "A centrally sponsored scheme under Samagra Shiksha that integrates NSQF-aligned vocational education with school academics to enhance employability and skill development of students.",
-  portalLink: "https://samagra.education.gov.in/vocational.html",
-  detailedDescription: [
-    "Vocational Education under NSQF is implemented as part of Samagra Shiksha by the Ministry of Education, Government of India.",
-    "Students of Classes 9 to 12 in government and government-aided schools can opt for NSQF-aligned vocational subjects along with regular academics.",
-    "Courses are based on approved job roles developed by Sector Skill Councils and include theory, practical training, field visits, internships, and employability skills.",
-    "Assessment and certification are conducted jointly by State Education Boards and Sector Skill Councils as per NSQF norms.",
-  ],
-  benefits: [
-    "NSQF-aligned skill training integrated within school curriculum.",
-    "Industry-relevant job role exposure at secondary and higher secondary level.",
-    "Joint certification by State Board and Sector Skill Council.",
-    "Improved employability and career readiness after school education.",
-    "Pathways for higher education, skill training, or employment.",
-  ],
-  eligibilityCriteria: [
-    "Indian students enrolled in Classes 9 to 12.",
-    "Studying in Government or Government-aided schools implementing NSQF vocational courses.",
-    "Selection of vocational subject as per school and state board guidelines.",
-  ],
-  nonEligible: [
-    "Students studying outside Classes 9 to 12.",
-    "Students from schools not offering NSQF vocational education.",
-    "Private schools not approved under Samagra Shiksha vocational component.",
-  ],
-  requiredDocuments: [
-    {
-      name: "School Enrollment / ID Proof",
-      description:
-        "Proof of enrollment in a government or government-aided school offering NSQF vocational education.",
-      image: "https://www.shutterstock.com/image-vector/student-id-card-template-260nw-1976109844.jpg",
-      officialLink: "https://samagra.education.gov.in/vocational.html",
-      videoGuide: "https://m.youtube.com/watch?v=vnh2pvBHbKk&t=39s&pp=ygUraG93IHRvIGdldCBib25hZmlkZSBjZXJ0aWZpY2F0ZSBmcm9tIHNjaG9vbA%3D%3D",
-      importance: "High",
-    },
-    {
-      name: "Aadhaar Card / Date of Birth Proof",
-      description:
-        "Identity and age proof of the student maintained in school records.",
-      image: "https://res.cloudinary.com/dzqy5botz/image/upload/v1767110850/aadhar_card_sample_en7rfp.jpg",
-      officialLink: "https://uidai.gov.in",
-      videoGuide: "https://m.youtube.com/watch?v=ld-aM5DPVj8&pp=ygUVSG93IHRvIGdldCBhYWRoYXJjYXJk",
-      importance: "Medium",
-    },
-    {
-      name: "Parental Consent (If Required)",
-      description:
-        "Consent from parent/guardian as prescribed by school or state education authority.",
-      image: "https://www.pdffiller.com/preview/100/92/100092833/large.png",
-      officialLink: "https://samagra.education.gov.in",
-      videoGuide: "https://www.youtube.com/watch?v=Dx8D9f-x7gg",
-      importance: "Medium",
-    },
-  ],
-  applicationProcess: {
-    offline: [
-      "Student selects vocational subject at the time of subject selection in school.",
-      "School verifies eligibility and enrolls the student under NSQF vocational course.",
-      "School coordinates training, assessment, and certification with implementing agency and Sector Skill Council.",
-    ],
-  },
-  faqs: [
-    {
-      question: "Is there an online application portal for students?",
-      answer:
-        "No. Students are enrolled through their respective schools. There is no direct public online application portal for individual students.",
-    },
-    {
-      question: "Is the vocational education under NSQF free?",
-      answer:
-        "Yes. For government and government-aided schools, vocational education is funded under Samagra Shiksha and students are not charged separate fees.",
-    },
-    {
-      question: "Who issues the certificate?",
-      answer:
-        "Certification is jointly issued by the State Education Board and the respective Sector Skill Council under NSQF.",
-    },
-  ],
-  imageUrl: "/public/Images/secondary_Edu/vocational_education.jpg",
-  launchedYear: 2014,
-  category: "Skill & Employability Enhancement",
-  detailedPage: "secondary_education",
-  icon: "GraduationCap",
-},
-  {
   title: "Samagra Shiksha Abhiyan (Samagra Shiksha)",
   shortName: "Samagra Shiksha",
   keyInfo: {
@@ -169,7 +75,7 @@ const schemes = [
         "The scheme covers education from pre-primary, primary, upper primary, secondary and senior secondary levels."
     }
   ],
-  imageUrl: "/Images/school_Edu/Samagra.jpg",
+  imageUrl: "/Images/secondary_Edu/SSA.jpg",
   launchedYear: 2018,
   category: "School Education (Integrated Scheme)",
   detailedPage: "school_education",
@@ -281,7 +187,7 @@ const schemes = [
         "The scholarship amount is transferred directly to the student’s bank account through Direct Benefit Transfer (DBT) via the National Scholarship Portal."
     }
   ],
-  imageUrl: "/Images/school_Edu/NMMSS.jpg",
+  imageUrl: "/Images/secondary_Edu/NMMS.jpg",
   launchedYear: 2008,
   category: "Scholarships & Financial Assistance",
   detailedPage: "secondary_education",
@@ -337,13 +243,106 @@ const schemes = [
         "All RMSA components such as infrastructure development, ICT support and equity interventions are now implemented under Samagra Shiksha."
     }
   ],
-  imageUrl: "/Images/school_Edu/RMSA.jpg",
+  imageUrl: "/Images/secondary_Edu/RMSA.jpg",
   launchedYear: 2009,
   category: "Secondary Education (Merged Scheme)",
   detailedPage: "secondary_education",
   icon: "Building"
-}
-,
+},
+ {
+  title: "Vocational Education Scheme (Under NSQF)",
+  shortName: "NSQF Vocational Education",
+  keyInfo: {
+    duration: "Class 9–12",
+    amount: "Free (Government funded)",
+    applyFrom: "2014",
+    lastDate: "As per State Education Board / School",
+  },
+  shortDescription:
+    "A centrally sponsored scheme under Samagra Shiksha that integrates NSQF-aligned vocational education with school academics to enhance employability and skill development of students.",
+  portalLink: "https://samagra.education.gov.in/vocational.html",
+  detailedDescription: [
+    "Vocational Education under NSQF is implemented as part of Samagra Shiksha by the Ministry of Education, Government of India.",
+    "Students of Classes 9 to 12 in government and government-aided schools can opt for NSQF-aligned vocational subjects along with regular academics.",
+    "Courses are based on approved job roles developed by Sector Skill Councils and include theory, practical training, field visits, internships, and employability skills.",
+    "Assessment and certification are conducted jointly by State Education Boards and Sector Skill Councils as per NSQF norms.",
+  ],
+  benefits: [
+    "NSQF-aligned skill training integrated within school curriculum.",
+    "Industry-relevant job role exposure at secondary and higher secondary level.",
+    "Joint certification by State Board and Sector Skill Council.",
+    "Improved employability and career readiness after school education.",
+    "Pathways for higher education, skill training, or employment.",
+  ],
+  eligibilityCriteria: [
+    "Indian students enrolled in Classes 9 to 12.",
+    "Studying in Government or Government-aided schools implementing NSQF vocational courses.",
+    "Selection of vocational subject as per school and state board guidelines.",
+  ],
+  nonEligible: [
+    "Students studying outside Classes 9 to 12.",
+    "Students from schools not offering NSQF vocational education.",
+    "Private schools not approved under Samagra Shiksha vocational component.",
+  ],
+  requiredDocuments: [
+    {
+      name: "School Enrollment / ID Proof",
+      description:
+        "Proof of enrollment in a government or government-aided school offering NSQF vocational education.",
+      image: "https://www.shutterstock.com/image-vector/student-id-card-template-260nw-1976109844.jpg",
+      officialLink: "https://samagra.education.gov.in/vocational.html",
+      videoGuide: "https://m.youtube.com/watch?v=vnh2pvBHbKk&t=39s&pp=ygUraG93IHRvIGdldCBib25hZmlkZSBjZXJ0aWZpY2F0ZSBmcm9tIHNjaG9vbA%3D%3D",
+      importance: "High",
+    },
+    {
+      name: "Aadhaar Card / Date of Birth Proof",
+      description:
+        "Identity and age proof of the student maintained in school records.",
+      image: "https://res.cloudinary.com/dzqy5botz/image/upload/v1767110850/aadhar_card_sample_en7rfp.jpg",
+      officialLink: "https://uidai.gov.in",
+      videoGuide: "https://m.youtube.com/watch?v=ld-aM5DPVj8&pp=ygUVSG93IHRvIGdldCBhYWRoYXJjYXJk",
+      importance: "Medium",
+    },
+    {
+      name: "Parental Consent (If Required)",
+      description:
+        "Consent from parent/guardian as prescribed by school or state education authority.",
+      image: "https://www.pdffiller.com/preview/100/92/100092833/large.png",
+      officialLink: "https://samagra.education.gov.in",
+      videoGuide: "https://www.youtube.com/watch?v=Dx8D9f-x7gg",
+      importance: "Medium",
+    },
+  ],
+  applicationProcess: {
+    offline: [
+      "Student selects vocational subject at the time of subject selection in school.",
+      "School verifies eligibility and enrolls the student under NSQF vocational course.",
+      "School coordinates training, assessment, and certification with implementing agency and Sector Skill Council.",
+    ],
+  },
+  faqs: [
+    {
+      question: "Is there an online application portal for students?",
+      answer:
+        "No. Students are enrolled through their respective schools. There is no direct public online application portal for individual students.",
+    },
+    {
+      question: "Is the vocational education under NSQF free?",
+      answer:
+        "Yes. For government and government-aided schools, vocational education is funded under Samagra Shiksha and students are not charged separate fees.",
+    },
+    {
+      question: "Who issues the certificate?",
+      answer:
+        "Certification is jointly issued by the State Education Board and the respective Sector Skill Council under NSQF.",
+    },
+  ],
+  imageUrl: "/Images/secondary_Edu/vocational.jpg",
+  launchedYear: 2014,
+  category: "Skill & Employability Enhancement",
+  detailedPage: "secondary_education",
+  icon: "GraduationCap",
+},
 ];
 
 const InsertData=async()=>{
