@@ -174,23 +174,37 @@ export default function Header() {
                   </button>
                 </SignedOut>
 
-              
+              <Link
+                href="/"
+                className="px-6 py-2 bg-blue-700 text-white rounded-full font-semibold text-center"
+              >
+                Home
+              </Link>
               <Link
                 href="/management"
                 className="px-6 py-2 bg-blue-700 text-white rounded-full font-semibold text-center"
               >
                 Management
               </Link>
+
               <button
-                onClick={toggleTheme}
-                className="w-9 h-9 mx-auto rounded-full border-2 border-gray-300 flex items-center justify-center"
-              >
-                {theme === 'light' ? (
-                  <Moon className="w-5 h-5" />
-                ) : (
-                  <Sun className="w-5 h-5" />
-                )}
-              </button>
+              onClick={toggleTheme}
+              className="w-9 h-9 mx-auto rounded-full border-2 flex items-center justify-center transition-all"
+              style={{
+                borderColor: theme === 'dark' ? '#ffffff' : '#d1d5db',
+                backgroundColor:
+                  theme === 'dark' ? 'rgba(255, 255, 255, 0.1)' : 'transparent',
+              }}
+            >
+              {theme === 'light' ? (
+                <Moon className="w-5 h-5 text-gray-700" />
+              ) : (
+                <Sun className="w-5 h-5 text-white" />
+              )}
+            </button>
+
+
+
             </div>
           )}
         </div>

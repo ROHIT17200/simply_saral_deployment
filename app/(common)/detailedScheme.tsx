@@ -290,7 +290,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ isDarkMode, shortName,imageUr
           .hero-section {
             height: 200px;
             border-radius: 12px;
-            margin: 24px 0;
+            margin: 0 0 24px;
           }
           .hero-overlay {
             padding: 16px;
