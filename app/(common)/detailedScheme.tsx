@@ -1201,13 +1201,12 @@ const SchemeDetailPage: React.FC<SchemeDetailLayoutProps> = ({ IWW ,module }) =>
                   </p>
                 </div>
                 <div className="w-full sm:w-auto">
-                  <Link
-                    href="/contact"
+                  <div
                     className="inline-flex items-center justify-center gap-2 bg-white text-blue-600 px-5 sm:px-6 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all whitespace-nowrap hover:shadow-lg hover:-translate-y-0.5 text-sm sm:text-base w-full sm:w-auto"
                   >
                     <Phone className="w-4 h-4" />
                     Contact Support
-                  </Link>
+                  </div>
                 </div>
               </div>
             </div>

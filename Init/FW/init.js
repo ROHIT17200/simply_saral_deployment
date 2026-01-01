@@ -138,7 +138,7 @@ const data = [
         "The KCC is generally valid for 5 years and is renewable subject to bank review.",
     },
   ],
-  imageUrl: "/Images/farmer_welf/kisan_credit_card.jpg",
+  imageUrl: "/Images/farmer_welf/kisan_Credit_Card.jpg",
   launchedYear: 1998,
   category: "Agricultural Credit & Finance",
   detailedPage: "farmer_schemes",
