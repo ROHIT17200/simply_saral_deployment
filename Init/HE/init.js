@@ -280,7 +280,7 @@ const data = [
         "The scholarship amount is transferred directly to the student’s Aadhaar-linked bank account through DBT.",
     },
   ],
-  imageUrl: "/Images/higher_Edu/POST_OBC.jpg",
+  imageUrl: "/Images/higher_Edu/POST.jpg",
   launchedYear: 2021,
   category: "Scholarships & Financial Aid",
   detailedPage: "higher_education",
